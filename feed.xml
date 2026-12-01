@@ -4,7 +4,7 @@
   <id>https://choisooyoung-dev.github.io/</id>
   <title>Soo Dev Log</title>
   <subtitle>MySQL, JS/Node.js, 개발방법론, CS 등 공부 기록</subtitle>
-  <updated>2026-12-01T16:14:50+09:00</updated>
+  <updated>2026-12-01T17:14:06+09:00</updated>
   <author>
     <name>Sooyoung Choi</name>
     <uri>https://choisooyoung-dev.github.io/</uri>
@@ -17,6 +17,30 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>Java 캡슐화: 재고를 함부로 못 바꾸게 막기</title>
+    <link href="https://choisooyoung-dev.github.io/posts/java-encapsulation/" rel="alternate" type="text/html" title="Java 캡슐화: 재고를 함부로 못 바꾸게 막기" />
+    <published>2026-12-01T17:08:00+09:00</published>
+  
+    <updated>2026-12-01T17:08:00+09:00</updated>
+  
+    <id>https://choisooyoung-dev.github.io/posts/java-encapsulation/</id>
+    <content src="https://choisooyoung-dev.github.io/posts/java-encapsulation/" />
+    <author>
+      <name>Sooyoung Choi</name>
+    </author>
+
+  
+    
+    <category term="Java" />
+    
+  
+
+  <summary>재고 수량이 음수가 되는 상황을 직접 만들어 보고, private 필드와 의도가 드러나는 메서드로 잘못된 값이 들어오는 길을 한 곳에서 막는 캡슐화를 정리한다.</summary>
+
+  </entry>
 
   
   <entry>
@@ -111,30 +135,6 @@
   
 
   <summary>여러 대의 서버에 배포할 때 환경변수를 서버마다 관리하지 않고, AWS Parameter Store/Secrets Manager와 GitHub Actions로 중앙에서 관리하는 방법을 정리한다.</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>Git 실습 3: stash와 fast-forward 병합</title>
-    <link href="https://choisooyoung-dev.github.io/posts/git-practice-03-stash-fast-forward/" rel="alternate" type="text/html" title="Git 실습 3: stash와 fast-forward 병합" />
-    <published>2026-09-11T16:20:00+09:00</published>
-  
-    <updated>2026-09-11T16:20:00+09:00</updated>
-  
-    <id>https://choisooyoung-dev.github.io/posts/git-practice-03-stash-fast-forward/</id>
-    <content src="https://choisooyoung-dev.github.io/posts/git-practice-03-stash-fast-forward/" />
-    <author>
-      <name>Sooyoung Choi</name>
-    </author>
-
-  
-    
-    <category term="Git" />
-    
-  
-
-  <summary>커밋하기 어려운 작업을 stash에 보관하고 다른 브랜치에서 복원한 뒤, fast-forward 방식으로 main에 병합한다.</summary>
 
   </entry>
 
