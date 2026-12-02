@@ -4,7 +4,7 @@
   <id>https://choisooyoung-dev.github.io/</id>
   <title>Soo Dev Log</title>
   <subtitle>MySQL, JS/Node.js, 개발방법론, CS 등 공부 기록</subtitle>
-  <updated>2026-12-01T17:14:06+09:00</updated>
+  <updated>2026-12-02T16:47:03+09:00</updated>
   <author>
     <name>Sooyoung Choi</name>
     <uri>https://choisooyoung-dev.github.io/</uri>
@@ -17,6 +17,30 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>[Java 코테] 모의고사: 매개변수가 하나뿐일 때 의심할 것, 그리고 % 연산</title>
+    <link href="https://choisooyoung-dev.github.io/posts/java-cote-mock-exam/" rel="alternate" type="text/html" title="[Java 코테] 모의고사: 매개변수가 하나뿐일 때 의심할 것, 그리고 % 연산" />
+    <published>2026-12-02T16:40:00+09:00</published>
+  
+    <updated>2026-12-02T16:40:00+09:00</updated>
+  
+    <id>https://choisooyoung-dev.github.io/posts/java-cote-mock-exam/</id>
+    <content src="https://choisooyoung-dev.github.io/posts/java-cote-mock-exam/" />
+    <author>
+      <name>Sooyoung Choi</name>
+    </author>
+
+  
+    
+    <category term="Java" />
+    
+  
+
+  <summary>프로그래머스 Lv.1 모의고사를 풀며 막혔던 세 가지(문제 속 고정 데이터, % 로 패턴 반복, 크기를 모르는 결과 배열)와 최댓값 비교 버그를 실행 결과로 정리한다.</summary>
+
+  </entry>
 
   
   <entry>
@@ -111,30 +135,6 @@
   
 
   <summary>Java 기본 타입을 주문 데이터로 직접 실행해 보며 int 범위, long 리터럴, 정수 나눗셈, (int) 형변환, 돈 계산에서 double을 피하는 이유를 정리한다.</summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>환경변수 관리: Parameter Store, Secrets Manager, GitHub Actions</title>
-    <link href="https://choisooyoung-dev.github.io/posts/env-variable-management/" rel="alternate" type="text/html" title="환경변수 관리: Parameter Store, Secrets Manager, GitHub Actions" />
-    <published>2026-09-14T10:00:00+09:00</published>
-  
-    <updated>2026-09-14T10:00:00+09:00</updated>
-  
-    <id>https://choisooyoung-dev.github.io/posts/env-variable-management/</id>
-    <content src="https://choisooyoung-dev.github.io/posts/env-variable-management/" />
-    <author>
-      <name>Sooyoung Choi</name>
-    </author>
-
-  
-    
-    <category term="CI/CD" />
-    
-  
-
-  <summary>여러 대의 서버에 배포할 때 환경변수를 서버마다 관리하지 않고, AWS Parameter Store/Secrets Manager와 GitHub Actions로 중앙에서 관리하는 방법을 정리한다.</summary>
 
   </entry>
 
